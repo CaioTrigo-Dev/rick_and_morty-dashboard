@@ -1,6 +1,11 @@
 
-export type Status = "Alive" | "Death" | unknown;
-export type Gender = "Female" | "Male" | unknown;
+export type Status = "Alive" | "Dead" | "unknown";
+export type Gender = "Female" | "Male" | "unknown";
+
+export interface info{
+    count: number,
+    pages: number
+}
 
 export interface Caracteres {
     id: number,
@@ -13,3 +18,10 @@ export interface Caracteres {
     url: string
 }
 
+export interface apiResponse{
+    info: {
+        count: number,
+        pages: number
+    }
+    results: Caracteres[]
+}
