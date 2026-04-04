@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+a{
+    background-color: rgb(188, 255, 149);
+    border-radius: 5px;
+    padding: 10px;
+}
+a:hover{
+    background-color: rgb(121, 224, 61);
+    cursor: pointer;
+}
+a:active{
+    background-color: rgb(79, 138, 45);
+    cursor: grabbing
+}
