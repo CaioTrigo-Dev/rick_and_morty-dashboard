@@ -19,6 +19,7 @@ export interface Characters {
 }
 
 
+
 export interface apiResponse{
     info: {
         count: number,

@@ -1,45 +1,41 @@
-import type { Characters, Status} from "../@types"
 import {Icon} from '@iconify/react';
+import { colorIcon, colorIconGender, iconNameGender, iconNameSpieces, iconNameStatus, type CharacterProps } from '../@types/CharacterCard';
 
-interface CharacterProps{
-    character: Characters;
-}
 export default function CharacterCard({character}: CharacterProps){
 
-    const iconName: Record<Status, string> = {
-        Alive: "mdi:heart",
-        Dead: "mdi:heart-off",
-        unknown: "mingcute:question-fill"
-    }
-
-    const colorIcon: Record<Status, string> = {
-        Alive: "text-red-500",
-        Dead: "text-black",
-        unknown: "text-gray-600"
-    }
     return(
         <div className="max-auto px-4 py-8 ">
-                <div className="flex items-center justify-center flex-col bg-green-700 shadow-md p-8 rounded-md w-70 h-120">
+                <div className="flex items-center justify-center flex-col 
+                bg-green-700 shadow-md p-8 rounded-md w-70 h-120">
                     <img className="w-50 h-50 rounded-lg" src={character.image} />
                         <h2 className="flex justify-center text-3xl
                         hover:text-white cursor-pointer active:text-green-500  p-2">
                             {character.name}
                         </h2>
                     <div className="m-2 p-4 flex flex-col justify-center items-center">
-                        <div className="flex flex-row-reverse justify-center items-center font-mono">
+                        <div className="flex flex-row-reverse justify-center items-center gap-2">
                             <p>{character.status === "unknown" ? '' : character.status}</p>
                             <Icon
                             className={`${colorIcon[character.status]}`}
-                            icon={iconName[character.status]} 
-                            width="12" height="12" />
+                            icon={iconNameStatus[character.status]} 
+                            width="18" height="18" />
                         </div>
 
-                        <div>
+                        <div className="flex flex-row-reverse justify-center items-center gap-2">
                             <p>{character.species}</p>
+                            <Icon
+                            icon={iconNameSpieces[character.species]}
+                            width="18" height="18"
+                            />
                         </div>
 
-                        <div>
-                            <p>{character.gender}</p>  
+                        <div className="flex flex-row-reverse justify-center items-center gap-2">
+                            <p>{character.gender === 'unknown' ? 'desconhecido' : character.gender}</p>
+                            <Icon
+                            className={colorIconGender[character.gender]}
+                            icon={iconNameGender[character.gender]}
+                            width="18" height="18"
+                            />  
                         </div>
 
                     </div>
