@@ -1,4 +1,4 @@
-import type { apiResponse, Caracteres} from "../@types";
+import type { apiResponse, Characters} from "../@types";
 
 export async function getCharacters(): Promise<any> {
     try{
@@ -13,7 +13,7 @@ export async function getCharacters(): Promise<any> {
 export default async function getSingleCharacter(id: number): Promise<any>{
     try{
         const response = await fetch(`https://rickandmortyapi.com/api/character/${id}`);
-        const data: Caracteres = await response.json();
+        const data: Characters = await response.json();
         return data
     }catch(e){
         console.error(e)

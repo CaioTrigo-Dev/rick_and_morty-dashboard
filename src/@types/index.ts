@@ -7,7 +7,7 @@ export interface info{
     pages: number
 }
 
-export interface Caracteres {
+export interface Characters {
     id: number,
     name: string,
     status: Status,
@@ -18,10 +18,11 @@ export interface Caracteres {
     url: string
 }
 
+
 export interface apiResponse{
     info: {
         count: number,
         pages: number
     }
-    results: Caracteres[]
+    results: Characters[]
 }

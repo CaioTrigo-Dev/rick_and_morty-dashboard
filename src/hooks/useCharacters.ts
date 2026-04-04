@@ -1,10 +1,10 @@
 import { useEffect, useState } from "react"
 import { getCharacters } from "../services/API";
-import type { Caracteres } from "../@types";
+import type { Characters } from "../@types";
 
 export default function useCharacters(){
 
-    const [characters, setCharacters] = useState<Caracteres[]>([]);
+    const [characters, setCharacters] = useState<Characters[]>([]);
     const [loading, setLoading] = useState<boolean>(true);
     const [error, setError] = useState<string>('');
     useEffect(()=>{
