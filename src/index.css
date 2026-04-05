@@ -16,3 +16,7 @@ a:active{
     background-color: rgb(79, 138, 45);
     cursor: grabbing
 }
+
+body{
+    background-color: rgb(188, 255, 149);
+}

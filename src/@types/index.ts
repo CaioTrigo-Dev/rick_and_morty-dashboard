@@ -15,6 +15,11 @@ export interface Characters {
     type: string,
     gender: Gender
     image: string,
+    url: string,
+    origin:OriginProps 
+}
+export interface OriginProps{
+    name: string,
     url: string
 }
 
