@@ -1,8 +1,12 @@
-import Home from "./pages/Home"
+import NavBar from "./components/NavBar"
+import AppRouter from "./routes"
 
 function App() {
   return(
-    <Home/>
+    <div>
+      <NavBar/>
+      <AppRouter/>
+    </div>
   )
 }
 

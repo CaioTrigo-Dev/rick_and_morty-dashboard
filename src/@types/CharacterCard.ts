@@ -1,8 +1,9 @@
 import type { Characters, Gender, Status } from ".";
 
 export interface CharacterProps{
-    character: Characters;
+    character: Characters; 
 }
+
 
 export const iconNameStatus: Record<Status, string> = {
     Alive: "mdi:heart",
